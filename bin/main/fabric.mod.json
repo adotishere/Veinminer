@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "connorsveiner",
+  "version": "${version}",
+  "name": "Connor's Veiner",
+  "description": "A simple vein miner that breaks all connected blocks of the same type when mining.",
+  "authors": ["Connor"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "server": ["com.connorsveiner.ConnorsVeiner"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "serversideveinandtreecap",
+  "version": "${version}",
+  "name": "Serverside Vein Miner and Treecapitator",
+  "description": "A Fabric based mod that adds customizable vein mining and a treecapitator.",
+  "authors": ["Adotishere"],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.DoubleBackflip.Veinminer"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
